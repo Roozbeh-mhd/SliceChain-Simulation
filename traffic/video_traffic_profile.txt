@@ -1,0 +1,1 @@
+# Traffic profile for 720p, 1080p, 2K, 4K video streams
