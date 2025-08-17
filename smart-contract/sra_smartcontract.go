@@ -1,1 +1,0 @@
-// Hyperledger smart contract for SRA-SC

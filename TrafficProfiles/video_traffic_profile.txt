@@ -1,0 +1,5 @@
+# Traffic profile for simulation
+Resolution: 720P, Bitrate: 2Mbps
+Resolution: 1080P, Bitrate: 4Mbps
+Resolution: 2K, Bitrate: 15Mbps
+Resolution: 4K, Bitrate: 25Mbps
